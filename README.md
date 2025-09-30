@@ -38,6 +38,6 @@ This repository includes the structured review of the paper, organized as follow
 
 ---
 
-## Authors
-- **Anshuman Mondal**  
-- **Divyaansh Ranjan**  
+## Authors  
+- [**Anshuman Mondal**](https://github.com/anshumanmondal2006)  
+- [**Divyaansh Ranjan**](https://github.com/divyaansh15hehe)  
