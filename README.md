@@ -27,7 +27,7 @@ This repository includes the structured review of the paper, organized as follow
 ---
 
 ## Additional Resources
-- Extra understanding / tutorial: https://code2tutorial.com/tutorial/b48a7cb9-b682-4a3d-b2f3-2783a30ed8aa/index.md  
+- Extra understanding / tutorial: https://code2tutorial.com/tutorial/b48a7cb9-b682-4a3d-b2f3-2783a30ed8aa/index.md 
 
 ---
 
